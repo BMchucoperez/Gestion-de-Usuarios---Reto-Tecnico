@@ -1,0 +1,23 @@
+.container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.welcome-card {
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.welcome-card mat-card-content {
+  padding: 20px;
+}
+
+.welcome-card button {
+  margin-top: 20px;
+}
+
+.welcome-card mat-icon {
+  margin-right: 8px;
+}
